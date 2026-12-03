@@ -249,12 +249,19 @@
    "InitiateCheckout": 36
   },
   "2026-12-02": {
-   "PageView": 84,
-   "ViewContent": 59,
-   "AddToCart": 21,
-   "InitiateCheckout": 17,
+   "PageView": 104,
+   "ViewContent": 75,
+   "AddToCart": 24,
+   "InitiateCheckout": 21,
    "Purchase": 4
+  },
+  "2026-12-03": {
+   "PageView": 23,
+   "ViewContent": 15,
+   "InitiateCheckout": 6,
+   "AddToCart": 4,
+   "Purchase": 2
   }
  },
- "updated_at": "2026-12-02T21:34:35+00:00"
+ "updated_at": "2026-12-03T10:34:08+00:00"
 }
